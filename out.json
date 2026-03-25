@@ -1,0 +1,17 @@
+[
+  {
+    "status": "In Stock",
+    "_id": "69ae5cf8ca435cdec3a6a2f8",
+    "name": "women t-shirt",
+    "images": [
+      "img1.jpg",
+      "img2.jpg",
+      "img3.jpg"
+    ],
+    "price": 400,
+    "rating": 3,
+    "category": "Women ",
+    "color": "Pink",
+    "__v": 0
+  }
+]
